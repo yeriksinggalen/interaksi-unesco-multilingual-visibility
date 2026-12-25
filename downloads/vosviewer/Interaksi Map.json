@@ -1,0 +1,7268 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "account",
+				"x": 0.3773,
+				"y": -0.0169,
+				"cluster": 1,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2020.3333
+				}
+			},
+			{
+				"id": 2,
+				"label": "attention",
+				"x": -0.0760,
+				"y": -0.0335,
+				"cluster": 5,
+				"weights": {
+					"Links": 16.0000,
+					"Total link strength": 19.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 3,
+				"label": "attractiveness",
+				"x": -0.2783,
+				"y": -0.7386,
+				"cluster": 3,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 4,
+				"label": "audience",
+				"x": 0.1951,
+				"y": -0.6109,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 5,
+				"label": "awareness",
+				"x": 0.0125,
+				"y": 0.3532,
+				"cluster": 4,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 37.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 6,
+				"label": "basis",
+				"x": 0.1953,
+				"y": -0.6047,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 7,
+				"label": "biodiversity",
+				"x": 0.0722,
+				"y": 0.5641,
+				"cluster": 4,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 34.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2020.3333
+				}
+			},
+			{
+				"id": 8,
+				"label": "biodiversity loss",
+				"x": 0.3832,
+				"y": 0.5509,
+				"cluster": 4,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 9,
+				"label": "branding",
+				"x": -0.2118,
+				"y": -0.8142,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.5000
+				}
+			},
+			{
+				"id": 10,
+				"label": "building",
+				"x": 0.1918,
+				"y": -0.0465,
+				"cluster": 1,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 11,
+				"label": "china",
+				"x": -0.9331,
+				"y": 0.0170,
+				"cluster": 2,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 27.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 12,
+				"label": "citation",
+				"x": 1.6291,
+				"y": -0.0888,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2026.0000
+				}
+			},
+			{
+				"id": 13,
+				"label": "city",
+				"x": -0.6957,
+				"y": 0.0463,
+				"cluster": 2,
+				"weights": {
+					"Links": 14.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 14,
+				"label": "cognitive image",
+				"x": -0.8969,
+				"y": -0.0412,
+				"cluster": 2,
+				"weights": {
+					"Links": 24.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.5000
+				}
+			},
+			{
+				"id": 15,
+				"label": "conservation",
+				"x": -0.1275,
+				"y": 0.4103,
+				"cluster": 4,
+				"weights": {
+					"Links": 36.0000,
+					"Total link strength": 47.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 16,
+				"label": "conservation culturomics",
+				"x": 0.0554,
+				"y": 0.6412,
+				"cluster": 4,
+				"weights": {
+					"Links": 21.0000,
+					"Total link strength": 25.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 17,
+				"label": "considerable part",
+				"x": 0.7884,
+				"y": 0.0400,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2019.5000
+				}
+			},
+			{
+				"id": 18,
+				"label": "consumption",
+				"x": -0.3961,
+				"y": 0.2557,
+				"cluster": 5,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 21.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 19,
+				"label": "coverage",
+				"x": 0.8615,
+				"y": 0.1477,
+				"cluster": 1,
+				"weights": {
+					"Links": 35.0000,
+					"Total link strength": 51.0000,
+					"Occurrences": 7.0000
+				},
+				"scores": {
+					"Average publication year": 2022.4286
+				}
+			},
+			{
+				"id": 20,
+				"label": "cultural heritage",
+				"x": -0.7218,
+				"y": -0.0569,
+				"cluster": 5,
+				"weights": {
+					"Links": 31.0000,
+					"Total link strength": 31.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.6667
+				}
+			},
+			{
+				"id": 21,
+				"label": "destination image",
+				"x": -0.7841,
+				"y": -0.2203,
+				"cluster": 2,
+				"weights": {
+					"Links": 41.0000,
+					"Total link strength": 63.0000,
+					"Occurrences": 6.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 22,
+				"label": "digital marketing",
+				"x": -0.2713,
+				"y": -0.7366,
+				"cluster": 3,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 23,
+				"label": "dimension",
+				"x": -0.6431,
+				"y": -0.0066,
+				"cluster": 2,
+				"weights": {
+					"Links": 32.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 24,
+				"label": "editor",
+				"x": 1.0814,
+				"y": -0.0225,
+				"cluster": 1,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.3333
+				}
+			},
+			{
+				"id": 25,
+				"label": "end",
+				"x": 0.4221,
+				"y": -0.1962,
+				"cluster": 3,
+				"weights": {
+					"Links": 34.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.3333
+				}
+			},
+			{
+				"id": 26,
+				"label": "english",
+				"x": 1.2429,
+				"y": -0.1888,
+				"cluster": 1,
+				"weights": {
+					"Links": 15.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.6667
+				}
+			},
+			{
+				"id": 27,
+				"label": "english wikipedia",
+				"x": 1.6288,
+				"y": -0.0914,
+				"cluster": 1,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 11.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2026.0000
+				}
+			},
+			{
+				"id": 28,
+				"label": "event",
+				"x": 0.3022,
+				"y": 0.1358,
+				"cluster": 4,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 32.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 29,
+				"label": "experience",
+				"x": -0.7876,
+				"y": -0.0176,
+				"cluster": 2,
+				"weights": {
+					"Links": 46.0000,
+					"Total link strength": 65.0000,
+					"Occurrences": 6.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 30,
+				"label": "face",
+				"x": -0.5003,
+				"y": -0.0616,
+				"cluster": 5,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.0000
+				}
+			},
+			{
+				"id": 31,
+				"label": "gender",
+				"x": 1.3428,
+				"y": -0.0337,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 32,
+				"label": "heritage value",
+				"x": -0.3977,
+				"y": -0.4655,
+				"cluster": 3,
+				"weights": {
+					"Links": 31.0000,
+					"Total link strength": 31.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.5000
+				}
+			},
+			{
+				"id": 33,
+				"label": "history",
+				"x": -0.4698,
+				"y": -0.0293,
+				"cluster": 2,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.5000
+				}
+			},
+			{
+				"id": 34,
+				"label": "important source",
+				"x": 0.1278,
+				"y": -0.0863,
+				"cluster": 2,
+				"weights": {
+					"Links": 29.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 35,
+				"label": "influence",
+				"x": -0.8345,
+				"y": 0.3853,
+				"cluster": 5,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.5000
+				}
+			},
+			{
+				"id": 36,
+				"label": "inscription",
+				"x": -0.5436,
+				"y": 0.4695,
+				"cluster": 5,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 37,
+				"label": "iucn",
+				"x": 0.1161,
+				"y": 0.5381,
+				"cluster": 4,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 32.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.6667
+				}
+			},
+			{
+				"id": 38,
+				"label": "lack",
+				"x": 0.2063,
+				"y": 0.3131,
+				"cluster": 4,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 39,
+				"label": "language",
+				"x": 0.8945,
+				"y": 0.0098,
+				"cluster": 1,
+				"weights": {
+					"Links": 51.0000,
+					"Total link strength": 87.0000,
+					"Occurrences": 13.0000
+				},
+				"scores": {
+					"Average publication year": 2021.5385
+				}
+			},
+			{
+				"id": 40,
+				"label": "language version",
+				"x": 0.9221,
+				"y": -0.1437,
+				"cluster": 1,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 28.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2019.7500
+				}
+			},
+			{
+				"id": 41,
+				"label": "large language model",
+				"x": 1.5796,
+				"y": -0.1176,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 8.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2026.0000
+				}
+			},
+			{
+				"id": 42,
+				"label": "large scale",
+				"x": -0.4335,
+				"y": 0.2656,
+				"cluster": 2,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.5000
+				}
+			},
+			{
+				"id": 43,
+				"label": "limitation",
+				"x": -0.3636,
+				"y": 0.5226,
+				"cluster": 5,
+				"weights": {
+					"Links": 24.0000,
+					"Total link strength": 25.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 44,
+				"label": "local content",
+				"x": 0.5892,
+				"y": -0.1978,
+				"cluster": 1,
+				"weights": {
+					"Links": 14.0000,
+					"Total link strength": 15.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 45,
+				"label": "motivation",
+				"x": -0.3016,
+				"y": 0.5441,
+				"cluster": 4,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.5000
+				}
+			},
+			{
+				"id": 46,
+				"label": "multilingual wikipedia",
+				"x": 1.2476,
+				"y": -0.0356,
+				"cluster": 1,
+				"weights": {
+					"Links": 14.0000,
+					"Total link strength": 19.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 47,
+				"label": "natural heritage",
+				"x": -0.2152,
+				"y": -0.8231,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.5000
+				}
+			},
+			{
+				"id": 48,
+				"label": "natural heritage site",
+				"x": -0.2230,
+				"y": -0.8177,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.5000
+				}
+			},
+			{
+				"id": 49,
+				"label": "nature",
+				"x": 0.0845,
+				"y": -0.0903,
+				"cluster": 3,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2020.3333
+				}
+			},
+			{
+				"id": 50,
+				"label": "need",
+				"x": 0.1632,
+				"y": -0.2602,
+				"cluster": 3,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 51,
+				"label": "online interest",
+				"x": 0.1659,
+				"y": 0.5344,
+				"cluster": 4,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 25.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 52,
+				"label": "online platform",
+				"x": -0.7860,
+				"y": 0.4287,
+				"cluster": 2,
+				"weights": {
+					"Links": 14.0000,
+					"Total link strength": 16.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.5000
+				}
+			},
+			{
+				"id": 53,
+				"label": "opportunity",
+				"x": -0.4656,
+				"y": -0.0518,
+				"cluster": 4,
+				"weights": {
+					"Links": 32.0000,
+					"Total link strength": 36.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 54,
+				"label": "order",
+				"x": 0.7034,
+				"y": 0.2923,
+				"cluster": 4,
+				"weights": {
+					"Links": 15.0000,
+					"Total link strength": 16.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.5000
+				}
+			},
+			{
+				"id": 55,
+				"label": "pageview",
+				"x": 0.3830,
+				"y": 0.4204,
+				"cluster": 4,
+				"weights": {
+					"Links": 36.0000,
+					"Total link strength": 55.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Average publication year": 2021.2000
+				}
+			},
+			{
+				"id": 56,
+				"label": "pandemic",
+				"x": -0.7480,
+				"y": -0.4764,
+				"cluster": 3,
+				"weights": {
+					"Links": 20.0000,
+					"Total link strength": 23.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.0000
+				}
+			},
+			{
+				"id": 57,
+				"label": "participation",
+				"x": 1.0931,
+				"y": 0.0483,
+				"cluster": 1,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2019.5000
+				}
+			},
+			{
+				"id": 58,
+				"label": "people interact",
+				"x": -0.3144,
+				"y": 0.4006,
+				"cluster": 5,
+				"weights": {
+					"Links": 21.0000,
+					"Total link strength": 21.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 59,
+				"label": "perception",
+				"x": -0.8005,
+				"y": -0.2558,
+				"cluster": 2,
+				"weights": {
+					"Links": 46.0000,
+					"Total link strength": 76.0000,
+					"Occurrences": 7.0000
+				},
+				"scores": {
+					"Average publication year": 2023.2857
+				}
+			},
+			{
+				"id": 60,
+				"label": "photograph",
+				"x": -1.1010,
+				"y": 0.2159,
+				"cluster": 2,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 13.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 61,
+				"label": "place",
+				"x": -0.1003,
+				"y": 0.0715,
+				"cluster": 5,
+				"weights": {
+					"Links": 26.0000,
+					"Total link strength": 29.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 62,
+				"label": "point",
+				"x": -0.4553,
+				"y": -0.6237,
+				"cluster": 3,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.3333
+				}
+			},
+			{
+				"id": 63,
+				"label": "policymaker",
+				"x": -0.8784,
+				"y": 0.0168,
+				"cluster": 2,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 64,
+				"label": "popularity",
+				"x": 0.4996,
+				"y": 0.1760,
+				"cluster": 1,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 23.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2020.6667
+				}
+			},
+			{
+				"id": 65,
+				"label": "portuguese",
+				"x": -0.5763,
+				"y": -0.1158,
+				"cluster": 2,
+				"weights": {
+					"Links": 23.0000,
+					"Total link strength": 23.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2025.0000
+				}
+			},
+			{
+				"id": 66,
+				"label": "possibility",
+				"x": -0.1205,
+				"y": -0.5379,
+				"cluster": 3,
+				"weights": {
+					"Links": 23.0000,
+					"Total link strength": 27.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.3333
+				}
+			},
+			{
+				"id": 67,
+				"label": "potential",
+				"x": -0.5397,
+				"y": -0.0419,
+				"cluster": 4,
+				"weights": {
+					"Links": 40.0000,
+					"Total link strength": 49.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 68,
+				"label": "production",
+				"x": -0.1243,
+				"y": 0.0403,
+				"cluster": 5,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2021.7500
+				}
+			},
+			{
+				"id": 69,
+				"label": "public awareness",
+				"x": 0.3859,
+				"y": 0.5435,
+				"cluster": 4,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 24.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 70,
+				"label": "public interest",
+				"x": 0.1654,
+				"y": 0.5253,
+				"cluster": 4,
+				"weights": {
+					"Links": 22.0000,
+					"Total link strength": 25.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 71,
+				"label": "publication",
+				"x": 1.5568,
+				"y": -0.0796,
+				"cluster": 1,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 10.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.5000
+				}
+			},
+			{
+				"id": 72,
+				"label": "reference",
+				"x": 0.4021,
+				"y": -0.0578,
+				"cluster": 1,
+				"weights": {
+					"Links": 31.0000,
+					"Total link strength": 35.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.3333
+				}
+			},
+			{
+				"id": 73,
+				"label": "relevance",
+				"x": 0.6321,
+				"y": 0.1104,
+				"cluster": 1,
+				"weights": {
+					"Links": 17.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 74,
+				"label": "review",
+				"x": -0.8231,
+				"y": 0.1585,
+				"cluster": 2,
+				"weights": {
+					"Links": 34.0000,
+					"Total link strength": 46.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2025.0000
+				}
+			},
+			{
+				"id": 75,
+				"label": "season",
+				"x": -0.4967,
+				"y": 0.1937,
+				"cluster": 2,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2020.0000
+				}
+			},
+			{
+				"id": 76,
+				"label": "sentiment analysis",
+				"x": -0.7396,
+				"y": -0.0840,
+				"cluster": 2,
+				"weights": {
+					"Links": 27.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.5000
+				}
+			},
+			{
+				"id": 77,
+				"label": "service",
+				"x": -1.0704,
+				"y": 0.1859,
+				"cluster": 2,
+				"weights": {
+					"Links": 17.0000,
+					"Total link strength": 17.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.5000
+				}
+			},
+			{
+				"id": 78,
+				"label": "significance",
+				"x": -0.8018,
+				"y": 0.2646,
+				"cluster": 5,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 33.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2022.6667
+				}
+			},
+			{
+				"id": 79,
+				"label": "smart technology",
+				"x": -0.5266,
+				"y": -0.7896,
+				"cluster": 3,
+				"weights": {
+					"Links": 16.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.5000
+				}
+			},
+			{
+				"id": 80,
+				"label": "species",
+				"x": 0.1964,
+				"y": 0.5282,
+				"cluster": 4,
+				"weights": {
+					"Links": 29.0000,
+					"Total link strength": 46.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2021.5000
+				}
+			},
+			{
+				"id": 81,
+				"label": "state",
+				"x": -0.4735,
+				"y": 0.3490,
+				"cluster": 5,
+				"weights": {
+					"Links": 23.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 82,
+				"label": "statement",
+				"x": 1.1257,
+				"y": 0.0140,
+				"cluster": 1,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 11.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 83,
+				"label": "suggestion",
+				"x": -0.3432,
+				"y": -0.4659,
+				"cluster": 3,
+				"weights": {
+					"Links": 26.0000,
+					"Total link strength": 27.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 84,
+				"label": "term",
+				"x": -0.2045,
+				"y": -0.0713,
+				"cluster": 2,
+				"weights": {
+					"Links": 29.0000,
+					"Total link strength": 38.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2023.5000
+				}
+			},
+			{
+				"id": 85,
+				"label": "tf idf",
+				"x": -0.8537,
+				"y": -0.1525,
+				"cluster": 2,
+				"weights": {
+					"Links": 24.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2025.5000
+				}
+			},
+			{
+				"id": 86,
+				"label": "threat",
+				"x": -0.0893,
+				"y": 0.5955,
+				"cluster": 4,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 20.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2023.0000
+				}
+			},
+			{
+				"id": 87,
+				"label": "tourism",
+				"x": -0.4301,
+				"y": -0.3858,
+				"cluster": 3,
+				"weights": {
+					"Links": 44.0000,
+					"Total link strength": 60.0000,
+					"Occurrences": 6.0000
+				},
+				"scores": {
+					"Average publication year": 2022.6667
+				}
+			},
+			{
+				"id": 88,
+				"label": "tourist",
+				"x": -0.8666,
+				"y": -0.0278,
+				"cluster": 2,
+				"weights": {
+					"Links": 36.0000,
+					"Total link strength": 57.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Average publication year": 2023.8000
+				}
+			},
+			{
+				"id": 89,
+				"label": "tourist destination",
+				"x": -0.3345,
+				"y": -0.7843,
+				"cluster": 3,
+				"weights": {
+					"Links": 24.0000,
+					"Total link strength": 34.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.3333
+				}
+			},
+			{
+				"id": 90,
+				"label": "tripadvisor",
+				"x": -0.7781,
+				"y": 0.2346,
+				"cluster": 2,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 33.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2025.0000
+				}
+			},
+			{
+				"id": 91,
+				"label": "user generated content",
+				"x": -0.8761,
+				"y": -0.0730,
+				"cluster": 2,
+				"weights": {
+					"Links": 19.0000,
+					"Total link strength": 22.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.0000
+				}
+			},
+			{
+				"id": 92,
+				"label": "version",
+				"x": 1.2751,
+				"y": -0.0601,
+				"cluster": 1,
+				"weights": {
+					"Links": 21.0000,
+					"Total link strength": 30.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2022.5000
+				}
+			},
+			{
+				"id": 93,
+				"label": "visitor",
+				"x": -0.9970,
+				"y": 0.0168,
+				"cluster": 2,
+				"weights": {
+					"Links": 21.0000,
+					"Total link strength": 27.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2023.3333
+				}
+			},
+			{
+				"id": 94,
+				"label": "web",
+				"x": 1.2459,
+				"y": -0.0542,
+				"cluster": 1,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 12.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2022.0000
+				}
+			},
+			{
+				"id": 95,
+				"label": "wikidata",
+				"x": 1.0913,
+				"y": -0.0334,
+				"cluster": 1,
+				"weights": {
+					"Links": 17.0000,
+					"Total link strength": 25.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2021.5000
+				}
+			},
+			{
+				"id": 96,
+				"label": "wikipedia article",
+				"x": 0.3773,
+				"y": 0.0580,
+				"cluster": 1,
+				"weights": {
+					"Links": 29.0000,
+					"Total link strength": 39.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Average publication year": 2020.6000
+				}
+			},
+			{
+				"id": 97,
+				"label": "wikipedia citation",
+				"x": 1.5438,
+				"y": -0.0641,
+				"cluster": 1,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Average publication year": 2024.5000
+				}
+			},
+			{
+				"id": 98,
+				"label": "wikipedia page",
+				"x": -0.3985,
+				"y": 0.4831,
+				"cluster": 5,
+				"weights": {
+					"Links": 25.0000,
+					"Total link strength": 26.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Average publication year": 2021.6667
+				}
+			},
+			{
+				"id": 99,
+				"label": "world",
+				"x": 0.3443,
+				"y": -0.4492,
+				"cluster": 3,
+				"weights": {
+					"Links": 28.0000,
+					"Total link strength": 33.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Average publication year": 2021.0000
+				}
+			},
+			{
+				"id": 100,
+				"label": "world heritage site",
+				"x": -0.6802,
+				"y": 0.3142,
+				"cluster": 5,
+				"weights": {
+					"Links": 30.0000,
+					"Total link strength": 38.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Average publication year": 2023.7500
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 2,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 17,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 18,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 28,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 2,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 4,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 6,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 22,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 3,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 6,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 4,
+				"target_id": 99,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 7,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 8,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 15,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 16,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 37,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 9,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 6,
+				"target_id": 99,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 8,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 15,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 16,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 55,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 7,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 16,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 37,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 8,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 47,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 48,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 9,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 11,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 24,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 13,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 14,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 21,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 63,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 11,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 26,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 27,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 12,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 15,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 13,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 23,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 14,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 16,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 21,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 55,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 80,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 15,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 19,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 19,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 17,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 20,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 61,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 26,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 28,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 37,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 39,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 40,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 54,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 92,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 19,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 22,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 35,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 20,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 23,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 29,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 59,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 74,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 76,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 84,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 85,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 87,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 88,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 91,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 93,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 21,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 29,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 33,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 23,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 25,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 31,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 24,
+				"target_id": 95,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 28,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 50,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 27,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 39,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 40,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 92,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 26,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 39,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 46,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 27,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 38,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 28,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 30,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 32,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 35,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 59,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 74,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 78,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 84,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 85,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 88,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 90,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 93,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 29,
+				"target_id": 100,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 56,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 30,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 31,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 33,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 47,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 48,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 34,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 33,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 36,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 78,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 37,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 36,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 52,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 86,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 37,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 39,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 42,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 38,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 40,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 41,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 44,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 46,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 49,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 55,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 68,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 72,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 73,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 92,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 95,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 96,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 39,
+				"target_id": 99,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 44,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 46,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 92,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 95,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 40,
+				"target_id": 99,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 71,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 41,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 43,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 42,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 45,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 98,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 43,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 44,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 45,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 64,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 46,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 48,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 47,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 49,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 48,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 50,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 51,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 55,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 70,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 51,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 59,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 60,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 74,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 90,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 52,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 56,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 67,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 55,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 57,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 69,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 58,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 64,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 69,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 70,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 80,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 55,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 59,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 62,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 66,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 67,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 56,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 57,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 61,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 58,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 60,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 62,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 63,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 66,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 67,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 74,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 76,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 78,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 84,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 85,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 87,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 88,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 90,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 91,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 59,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 60,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 68,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 61,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 65,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 66,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 62,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 63,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 64,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 68,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 67,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 79,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 66,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 79,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 67,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 81,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 96,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 68,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 70,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 69,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 80,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 70,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 71,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 82,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 92,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 95,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 75,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 84,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 85,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 90,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 77,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 80,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 75,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 84,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 85,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 78,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 77,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 81,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 83,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 78,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 79,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 80,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 86,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 81,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 92,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 95,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 82,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 87,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 88,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 89,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 83,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 85,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 91,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 84,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 87,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 88,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 93,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 85,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 86,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 86,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 88,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 89,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 93,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 87,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 90,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 93,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 88,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 89,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 90,
+				"target_id": 91,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 90,
+				"target_id": 100,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 92,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 92,
+				"target_id": 95,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 92,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 93,
+				"target_id": 100,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 95,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 97,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 95,
+				"target_id": 96,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 96,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 100,
+				"strength": 1.0000
+			}
+		]
+	}
+}

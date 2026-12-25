@@ -1,0 +1,103 @@
+label	replace by
+ability	
+approach	
+article	
+author	
+background	
+case	
+case study	
+challenge	
+conclusion	
+count	
+data	
+dataset	
+difference	
+effect	
+example	
+factor	
+field	
+finding	
+focus	
+form	
+framework	
+group	
+implication	
+importance	
+indicator	
+interest	
+method	
+methodology	
+number	
+objective	
+paper	
+part	
+perspective	
+practice	
+process	
+research	
+result	
+role	
+sample	
+section	
+source	
+study	
+tool	
+topic	
+total	
+use	
+user	
+value	
+way	
+work	
+wiki	wikipedia
+wikipedias	wikipedia
+wikipedia edition	wikipedia language edition
+language edition	wikipedia language edition
+wikipedia language versions	wikipedia language edition
+wikipedia language version	wikipedia language edition
+page view	pageview
+page views	pageview
+pageviews	pageview
+wikipedia page view	pageview
+wikipedia page views	pageview
+wikipedia pageview	pageview
+wikipedia pageviews	pageview
+world heritage sites	world heritage site
+unesco world heritage site	world heritage site
+unesco world heritage sites	world heritage site
+cultural heritage site	cultural heritage site
+cultural heritage sites	cultural heritage site
+heritage sites	heritage site
+digital presence	digital visibility
+article coverage	content coverage
+knowledge gap	content gap
+knowledge gaps	content gap
+content gaps	content gap
+information asymmetry	information asymmetry
+language bias	language bias
+linguistic diversity	language diversity
+tourist destination image	destination image
+tourism destination image	destination image
+online destination image	destination image
+ugc	user generated content
+user-generated content	user generated content
+abstract wikipedia	
+change	
+kind	
+label	
+fact	
+man	
+woman	
+project	
+recent year	
+researcher	
+respect	
+wide variety	
+photo	photograph
+tdi	destination image
+social medium	social media
+wikipedia view	pageview
+natural world heritage site	natural world heritage site
+conservation culturomic	conservation culturomics
+english wikipedia	English Wikipedia
+multilingual wikipedia article	multilingual Wikipedia

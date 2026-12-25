@@ -1,0 +1,17 @@
+﻿analysis_set,code,eligible_pairs,both_present,id_only,en_only,both_absent,id_present,en_present
+All coded linked pairs,H01,7,6,0,1,0,6,7
+All coded linked pairs,H02,7,6,0,1,0,6,7
+All coded linked pairs,C01,7,5,0,1,1,5,6
+All coded linked pairs,C02,7,6,0,1,0,6,7
+All coded linked pairs,T01,7,4,2,0,1,6,4
+All coded linked pairs,T02,7,1,3,1,2,4,2
+All coded linked pairs,G01,7,4,1,1,1,5,5
+All coded linked pairs,G02,7,6,0,1,0,6,7
+Exact property scope only,H01,4,3,0,1,0,3,4
+Exact property scope only,H02,4,3,0,1,0,3,4
+Exact property scope only,C01,4,3,0,1,0,3,4
+Exact property scope only,C02,4,3,0,1,0,3,4
+Exact property scope only,T01,4,2,1,0,1,3,2
+Exact property scope only,T02,4,1,0,1,2,1,2
+Exact property scope only,G01,4,2,1,0,1,3,2
+Exact property scope only,G02,4,3,0,1,0,3,4

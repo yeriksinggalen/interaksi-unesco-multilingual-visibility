@@ -1,0 +1,71 @@
+property_id,language_project,observed_months,denominator_months,title_views,edition_views,current_sitelink,complete_24_month_rate,completeness_note
+592,ar,0,24,,4041212911,True,,"incomplete title observations, not zero"
+592,en,24,24,20318.0,177067582916,True,0.11474714719316387,complete 24 months
+592,es,0,24,,17202377731,False,,"current absence, not historical inference"
+592,fr,24,24,604.0,15963796795,True,0.03783561064803694,complete 24 months
+592,id,0,24,,2465553089,False,,"current absence, not historical inference"
+592,ru,0,24,,19893970826,False,,"current absence, not historical inference"
+592,zh,24,24,4899.0,10941934113,True,0.44772706081089886,complete 24 months
+593,ar,0,24,,4041212911,True,,"incomplete title observations, not zero"
+593,en,24,24,17912.0,177067582916,True,0.10115911509616848,complete 24 months
+593,es,24,24,899.0,17202377731,True,0.05226021739889674,complete 24 months
+593,fr,24,24,1295.0,15963796795,True,0.0811210526311388,complete 24 months
+593,id,24,24,24414.0,2465553089,True,9.90203784656774,complete 24 months
+593,ru,24,24,2033.0,19893970826,True,0.10219176542387476,complete 24 months
+593,zh,24,24,2595.0,10941934113,True,0.23716099669407686,complete 24 months
+608,ar,24,24,847.0,4041212911,True,0.20959054092262847,complete 24 months
+608,en,24,24,41244.0,177067582916,True,0.2329280115579708,complete 24 months
+608,es,24,24,2755.0,17202377731,True,0.1601522791256513,complete 24 months
+608,fr,24,24,2405.0,15963796795,True,0.1506533834578292,complete 24 months
+608,id,24,24,51189.0,2465553089,True,20.761670161708693,complete 24 months
+608,ru,24,24,1744.0,19893970826,True,0.08766475105717539,complete 24 months
+608,zh,24,24,3929.0,10941934113,True,0.3590772855533827,complete 24 months
+609,ar,24,24,2213.0,4041212911,True,0.5476078713834437,complete 24 months
+609,en,24,24,121134.0,177067582916,True,0.6841116708385033,complete 24 months
+609,es,24,24,19352.0,17202377731,True,1.1249607642974968,complete 24 months
+609,fr,24,24,6506.0,15963796795,True,0.4075471570796827,complete 24 months
+609,id,24,24,48248.0,2465553089,True,19.568834358204324,complete 24 months
+609,ru,24,24,16563.0,19893970826,True,0.8325638026146767,complete 24 months
+609,zh,24,24,9541.0,10941934113,True,0.8719665007546001,complete 24 months
+642,ar,0,24,,4041212911,True,,"incomplete title observations, not zero"
+642,en,24,24,13044.0,177067582916,True,0.07366678747847374,complete 24 months
+642,es,0,24,,17202377731,False,,"current absence, not historical inference"
+642,fr,0,24,,15963796795,False,,"current absence, not historical inference"
+642,id,24,24,1377.0,2465553089,True,0.5584953762072491,complete 24 months
+642,ru,0,24,,19893970826,False,,"current absence, not historical inference"
+642,zh,0,24,,10941934113,False,,"current absence, not historical inference"
+955,ar,24,24,158.0,4041212911,True,0.039097172922993265,complete 24 months
+955,en,24,24,21310.0,177067582916,True,0.12034952784163411,complete 24 months
+955,es,24,24,2372.0,17202377731,True,0.13788791509475312,complete 24 months
+955,fr,24,24,1359.0,15963796795,True,0.08513012395808311,complete 24 months
+955,id,24,24,21584.0,2465553089,True,8.754222367507092,complete 24 months
+955,ru,24,24,959.0,19893970826,True,0.048205559784306885,complete 24 months
+955,zh,24,24,1668.0,10941934113,True,0.15244105683457426,complete 24 months
+1167,ar,24,24,377.0,4041212911,True,0.09328882399980039,complete 24 months
+1167,en,24,24,12654.0,177067582916,True,0.07146423863482113,complete 24 months
+1167,es,24,24,2017.0,17202377731,True,0.11725123302956032,complete 24 months
+1167,fr,24,24,869.0,15963796795,True,0.054435671611165734,complete 24 months
+1167,id,24,24,7015.0,2465553089,True,2.845203387141505,complete 24 months
+1167,ru,24,24,2183.0,19893970826,True,0.109731738278563,complete 24 months
+1167,zh,24,24,3305.0,10941934113,True,0.30204897652174334,complete 24 months
+1194,ar,0,24,,4041212911,False,,"current absence, not historical inference"
+1194,en,0,24,,177067582916,False,,"current absence, not historical inference"
+1194,es,0,24,,17202377731,False,,"current absence, not historical inference"
+1194,fr,0,24,,15963796795,False,,"current absence, not historical inference"
+1194,id,24,24,1439.0,2465553089,True,0.5836418637343729,complete 24 months
+1194,ru,0,24,,19893970826,False,,"current absence, not historical inference"
+1194,zh,0,24,,10941934113,False,,"current absence, not historical inference"
+1610,ar,0,24,,4041212911,False,,"current absence, not historical inference"
+1610,en,24,24,5477.0,177067582916,True,0.03093169235047537,complete 24 months
+1610,es,0,24,,17202377731,False,,"current absence, not historical inference"
+1610,fr,24,24,283.0,15963796795,True,0.017727612273831878,complete 24 months
+1610,id,24,24,11291.0,2465553089,True,4.579499849496042,complete 24 months
+1610,ru,2,24,64.0,19893970826,True,,"incomplete title observations, not zero"
+1610,zh,24,24,1656.0,10941934113,True,0.15134435858396583,complete 24 months
+1671,ar,0,24,,4041212911,False,,"current absence, not historical inference"
+1671,en,0,24,,177067582916,False,,"current absence, not historical inference"
+1671,es,0,24,,17202377731,False,,"current absence, not historical inference"
+1671,fr,0,24,,15963796795,False,,"current absence, not historical inference"
+1671,id,21,24,10135.0,2465553089,True,,"incomplete title observations, not zero"
+1671,ru,0,24,,19893970826,False,,"current absence, not historical inference"
+1671,zh,0,24,,10941934113,False,,"current absence, not historical inference"

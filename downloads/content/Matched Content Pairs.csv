@@ -1,0 +1,57 @@
+﻿property_id,site,code,id,en,difference_en_minus_id,pair_pattern,strict_exact_scope_pair
+1610,Ombilin Mining Heritage,H01,1,1,0,11,False
+1610,Ombilin Mining Heritage,H02,1,1,0,11,False
+1610,Ombilin Mining Heritage,C01,0,0,0,00,False
+1610,Ombilin Mining Heritage,C02,1,1,0,11,False
+1610,Ombilin Mining Heritage,T01,1,1,0,11,False
+1610,Ombilin Mining Heritage,T02,1,0,-1,10,False
+1610,Ombilin Mining Heritage,G01,0,1,1,01,False
+1610,Ombilin Mining Heritage,G02,1,1,0,11,False
+642,Prambanan Compounds,H01,0,1,1,01,True
+642,Prambanan Compounds,H02,0,1,1,01,True
+642,Prambanan Compounds,C01,0,1,1,01,True
+642,Prambanan Compounds,C02,0,1,1,01,True
+642,Prambanan Compounds,T01,0,0,0,00,True
+642,Prambanan Compounds,T02,0,0,0,00,True
+642,Prambanan Compounds,G01,0,0,0,00,True
+642,Prambanan Compounds,G02,0,1,1,01,True
+593,Sangiran,H01,1,1,0,11,True
+593,Sangiran,H02,1,1,0,11,True
+593,Sangiran,C01,1,1,0,11,True
+593,Sangiran,C02,1,1,0,11,True
+593,Sangiran,T01,1,1,0,11,True
+593,Sangiran,T02,0,1,1,01,True
+593,Sangiran,G01,1,1,0,11,True
+593,Sangiran,G02,1,1,0,11,True
+609,Komodo NP,H01,1,1,0,11,True
+609,Komodo NP,H02,1,1,0,11,True
+609,Komodo NP,C01,1,1,0,11,True
+609,Komodo NP,C02,1,1,0,11,True
+609,Komodo NP,T01,1,1,0,11,True
+609,Komodo NP,T02,1,1,0,11,True
+609,Komodo NP,G01,1,1,0,11,True
+609,Komodo NP,G02,1,1,0,11,True
+955,Lorentz NP,H01,1,1,0,11,False
+955,Lorentz NP,H02,1,1,0,11,False
+955,Lorentz NP,C01,1,1,0,11,False
+955,Lorentz NP,C02,1,1,0,11,False
+955,Lorentz NP,T01,1,0,-1,10,False
+955,Lorentz NP,T02,1,0,-1,10,False
+955,Lorentz NP,G01,1,1,0,11,False
+955,Lorentz NP,G02,1,1,0,11,False
+1167,Sumatra Rainforest Heritage,H01,1,1,0,11,True
+1167,Sumatra Rainforest Heritage,H02,1,1,0,11,True
+1167,Sumatra Rainforest Heritage,C01,1,1,0,11,True
+1167,Sumatra Rainforest Heritage,C02,1,1,0,11,True
+1167,Sumatra Rainforest Heritage,T01,1,0,-1,10,True
+1167,Sumatra Rainforest Heritage,T02,0,0,0,00,True
+1167,Sumatra Rainforest Heritage,G01,1,0,-1,10,True
+1167,Sumatra Rainforest Heritage,G02,1,1,0,11,True
+608,Ujung Kulon NP,H01,1,1,0,11,False
+608,Ujung Kulon NP,H02,1,1,0,11,False
+608,Ujung Kulon NP,C01,1,1,0,11,False
+608,Ujung Kulon NP,C02,1,1,0,11,False
+608,Ujung Kulon NP,T01,1,1,0,11,False
+608,Ujung Kulon NP,T02,1,0,-1,10,False
+608,Ujung Kulon NP,G01,1,1,0,11,False
+608,Ujung Kulon NP,G02,1,1,0,11,False

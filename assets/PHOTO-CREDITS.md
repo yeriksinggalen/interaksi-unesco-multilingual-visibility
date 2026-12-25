@@ -1,0 +1,1 @@
+Borobudur Indonesia 2.jpg — Philip Nalangan, 2012. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://commons.wikimedia.org/wiki/File:Borobudur_Indonesia_2.jpg . Resized and converted to WebP. Documentary photograph of Borobudur Temple, a component of Borobudur Temple Compounds; not evidence of Wikipedia traffic.
